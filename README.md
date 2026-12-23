@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Sei</h1>
-<h3 align="center">First-year IT student from Viet Nam</h3>
+<h1 align="center">Hi 👋, I'm Andrew (Nhien)</h1>
+<h3 align="center">Second-year CS student from Viet Nam</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
